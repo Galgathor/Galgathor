@@ -1,57 +1,48 @@
-# Hi, I'm Isaiah Peterson 👋
+# Hey, I'm Isaiah 👋
 
-**Systems & Infrastructure Enthusiast | HVAC Professional | Transitioning to IT**
+I like computers. Probably a little too much.
 
-I am a technical problem-solver with 7 years of experience troubleshooting complex physical systems, currently pivoting into Systems Engineering and Infrastructure. I treat my digital environments with the same rigor as mission-critical mechanical systems—prioritizing uptime, security, and scalability.
+I'm not a professional software developer. I'm just a guy who gets ideas, thinks *"I wonder if I could make that,"* and then spends an unreasonable amount of time finding out.
 
----
+Sometimes those ideas turn into useful software. Sometimes they turn into a folder full of abandoned experiments. Occasionally, something actually works.
 
-### 🛠️ Tech Stack & Tools
+I consider all three outcomes a success.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E74C3C?style=for-the-badge&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+### What I do around here
 
----
+I mostly build things because I think they'd be neat to have.
 
-### 🔬 The DASL (Domestic Applied Systems Laboratory)
-I architect and manage a production-mimicking homelab environment to master enterprise infrastructure.
+That usually involves:
+- Making software that solves problems I may or may not have invented myself.
+- Reinventing wheels because I want to know how wheels work.
+- Learning new languages, frameworks, and technologies by immediately attempting something beyond my skill level.
+- Spending six hours automating something that would've taken five minutes to do manually.
+- Starting another project before finishing the last one.
 
-* **Compute:** High-density **Proxmox VE** cluster (Primary node: 56 Cores / 128GB RAM).
-* **Networking:** **OPNsense** firewall with 4 isolated VLANs (Clients, Servers, IoT, Guest) routed through a **Dell Layer 3** managed switch.
-* **Identity & Access:** **Windows Server AD** domain controller with **Ubuntu** nodes integrated via LDAP/SSSD for centralized authentication.
-* **Security & Connectivity:** **Fail2ban** with strict SSH jail policies.
-    * **SSH Public Key Authentication** (synced via GitHub).
-    * **Cloudflare Tunnels** & **Nginx Proxy Manager** for secure service exposure.
-    * **Tailscale** mesh VPN for secure remote administration.
-* **Storage:** Custom-built **RAID-configured NAS** hosting a self-hosted cloud.
+My interests tend to wander between Linux, backend development, self-hosted software, automation, and game development.
 
----
+I have a particular fondness for open-source software and making things that people can run themselves.
 
-### 🚀 Featured Projects
+### The stuff I build
 
-* **[server-config](https://github.com/Galgathor/server-config):** A public repository containing a one-liner Bash script to automate the deployment of my custom Starship/ble.sh shell environment across new Ubuntu nodes.
-* **AI-Driven RPG Backend:** A complex inventory and quest management engine built with **C# .NET**, managed via a self-hosted **Gitea** instance.
-* **Infrastructure Monitoring:** External VPS deployment using **Uptime Kuma** with Discord webhook integration for real-time status alerts.
+Most of my projects start with *"Wouldn't it be cool if..."*
 
----
+I'm gradually putting more of them here on GitHub. Some are useful tools, some are experiments, and some are ideas that got wildly out of hand.
 
-### 📜 Certifications & Licenses
-* **CompTIA A+** (Certified 2026)
-* **CompTIA Network+** (In Progress)
-* **CompTIA Security+** (In Progress)
-* **Kentucky Journeyman HVAC License** (Logical Troubleshooting & Systems Maintenance)
-* **EPA Universal License** (Technical Accountability)
+Nothing here comes with a guarantee of brilliance, but I do try to make things that work.
 
----
+If you find something useful, neat. If you find something broken, that's considerably less neat.
 
-### 📫 Let's Connect
-* **LinkedIn:** [https://www.linkedin.com/in/isaiah-peterson/]
-* **Portfolio:** [https://galgathor.com]
-* **Email:** [isaiah.peterson99@gmail.com]
-* **Email:** [isaiah@galgathor.com] (Self Hosted)
+### A little about me
+
+Outside of computers, I work in HVAC, which mostly involves figuring out why expensive machines have decided to stop doing their jobs.
+
+Turns out troubleshooting computers and troubleshooting air conditioners have a surprising amount in common.
+
+I'm currently learning more about programming, Linux, and IT in general. I like understanding how things work, especially when that understanding lets me build something new.
+
+### Elsewhere on the internet
+
+🌐 **Website:** [galgathor.com](https://galgathor.com)  
+💼 **LinkedIn:** [Isaiah Peterson](https://www.linkedin.com/in/isaiah-peterson/)  
+📧 **Email:** [isaiah@galgathor.com](mailto:isaiah@galgathor.com)
