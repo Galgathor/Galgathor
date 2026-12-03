@@ -43,6 +43,5 @@ I'm currently learning more about programming, Linux, and IT in general. I like 
 
 ### Elsewhere on the internet
 
-🌐 **Website:** [galgathor.com](https://galgathor.com)  
 💼 **LinkedIn:** [Isaiah Peterson](https://www.linkedin.com/in/isaiah-peterson/)  
 📧 **Email:** [isaiah@galgathor.com](mailto:isaiah@galgathor.com)
